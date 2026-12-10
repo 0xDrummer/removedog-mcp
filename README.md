@@ -1,5 +1,7 @@
 # RemoveDog Image Metadata — Remote MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-0xdrummer-removedog-mcp-57cb590b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-0xdrummer-removedog-mcp-57cb590b)
+
 Public client-configuration and documentation repository for RemoveDog's zero-authentication **Streamable HTTP** remote Model Context Protocol (MCP) server, which strips embedded image metadata and lists detected field names from AI assistants.
 
 - **Remote MCP Endpoint**: `https://remove.dog/mcp` (No account, OAuth setup, or API key required)
