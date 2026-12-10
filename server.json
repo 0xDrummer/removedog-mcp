@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.0xDrummer/removedog-mcp",
+  "title": "RemoveDog Image Metadata",
+  "description": "Zero-auth remote MCP server to strip embedded image metadata and inspect detected field names.",
+  "version": "0.1.0",
+  "websiteUrl": "https://remove.dog/mcp/install",
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/0xDrummer/removedog-mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://remove.dog/mcp"
+    }
+  ]
+}
